@@ -12,7 +12,6 @@ import org.springframework.web.bind.annotation.RequestPart;
 import org.springframework.web.bind.annotation.RestController;
 import org.springframework.web.multipart.MultipartFile;
 
-/** Protected endpoints for indexing uploaded documents and answering questions about them. */
 @RestController
 @RequestMapping("/api/documents")
 public class DocumentController {

@@ -15,7 +15,7 @@ import org.springframework.web.cors.CorsConfiguration;
 import org.springframework.web.cors.CorsConfigurationSource;
 import org.springframework.web.cors.UrlBasedCorsConfigurationSource;
 
-/** Stateless JWT security and local frontend CORS configuration. */
+/** JWT security and local frontend CORS configuration. */
 @Configuration
 public class SecurityConfig {
 

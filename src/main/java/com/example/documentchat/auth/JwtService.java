@@ -11,7 +11,7 @@ import org.slf4j.LoggerFactory;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Service;
 
-/** Creates and verifies HMAC-SHA JWT tokens for authenticated API requests. */
+/** Creates and verifies JWT tokens for authenticated API requests */
 @Service
 public class JwtService {
 
@@ -35,7 +35,7 @@ public class JwtService {
         this.expirySeconds = expirySeconds;
     }
 
-    /** Generates a signed JWT token for the given username subject. */
+    /** Generates a signed JWT token for the given username */
     public String create(String subject) {
         Instant now = Instant.now();
         String token = Jwts.builder()
@@ -48,7 +48,7 @@ public class JwtService {
         return token;
     }
 
-    /** Validates the JWT signature and expiry, returning the subject claim. */
+    /** Validates the JWT signature and expiry */
     public String subject(String token) {
         return Jwts.parser()
                 .verifyWith(key)

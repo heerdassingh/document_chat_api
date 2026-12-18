@@ -28,7 +28,7 @@ import org.springframework.stereotype.Service;
 import org.springframework.web.multipart.MultipartFile;
 import org.springframework.web.server.ResponseStatusException;
 
-/** Handles document parsing, chunk embedding, vector storage, and grounded RAG chat. */
+/** Handles document parsing, chunk embedding, vector storage, and grounded RAG chat */
 @Service
 public class DocumentService {
 

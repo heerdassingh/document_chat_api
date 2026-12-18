@@ -13,7 +13,7 @@ import org.springframework.security.core.context.SecurityContextHolder;
 import org.springframework.stereotype.Component;
 import org.springframework.web.filter.OncePerRequestFilter;
 
-/** Extracts and validates Bearer JWT tokens from incoming HTTP Authorization headers. */
+/** Extracts and validates Bearer JWT tokens from incoming HTTP Authorization headers */
 @Component
 public class JwtAuthFilter extends OncePerRequestFilter {
 

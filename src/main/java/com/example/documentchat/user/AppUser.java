@@ -8,7 +8,6 @@ import jakarta.persistence.Id;
 import jakarta.persistence.Table;
 import jakarta.persistence.UniqueConstraint;
 
-/** Persisted application user account. */
 @Entity
 @Table(name = "app_users", uniqueConstraints = @UniqueConstraint(columnNames = "username"))
 public class AppUser {

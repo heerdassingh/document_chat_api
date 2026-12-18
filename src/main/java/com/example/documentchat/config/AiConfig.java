@@ -22,7 +22,7 @@ import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.context.annotation.Lazy;
 
-/** Configures lazy LangChain4j chat, embedding, and vector store beans (OpenAI/Qdrant or local mock). */
+/** Configures lazy LangChain4j chat, embedding, and vector store beans (OpenAI/Qdrant or local mock) */
 @Configuration
 public class AiConfig {
 
