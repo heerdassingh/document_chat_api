@@ -1,0 +1,35 @@
+server:
+  port: ${SERVER_PORT:8080}
+spring:
+  datasource:
+    url: jdbc:h2:file:./data/document-chat;MODE=PostgreSQL;DATABASE_TO_LOWER=TRUE
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+  servlet:
+    multipart:
+      max-file-size: 20MB
+      max-request-size: 20MB
+app:
+  jwt:
+    secret: ${JWT_SECRET:change-this-development-secret-to-a-random-32-byte-value}
+    expiration-seconds: ${JWT_EXPIRATION_SECONDS:1800}
+  qdrant:
+    host: ${QDRANT_HOST:localhost}
+    grpc-port: ${QDRANT_GRPC_PORT:6334}
+    use-tls: ${QDRANT_USE_TLS:false}
+    collection: ${QDRANT_COLLECTION:document_chunks}
+    vector-size: ${QDRANT_VECTOR_SIZE:1536}
+    api-key: ${QDRANT_API_KEY:}
+  ai:
+    mock: ${APP_AI_MOCK:auto}
+    chat-model: ${OPENAI_CHAT_MODEL:gpt-4o-mini}
+    embedding-model: ${OPENAI_EMBEDDING_MODEL:text-embedding-3-small}
+logging:
+  file:
+    name: logs/application.log
+  level:
+    com.example.documentchat: INFO
